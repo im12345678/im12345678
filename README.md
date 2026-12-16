@@ -54,4 +54,4 @@
 
 ### 📫 Connect With Me
 - **GitHub:** [github.com/im12345678](https://github.com/im12345678)
-- *(أضف رابط LinkedIn أو البريد الإلكتروني الخاص بك هنا لو حابب)*
+-  **Email:** [Imamahmed361@gmail.com](mailto:Imamahmed361@gmail.com)
